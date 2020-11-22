@@ -2,6 +2,9 @@
 ##### CREADO POR RAMÓN GÜERRI
 
 ###### fragmento de la Odisea, de Homero
+
+![](https://github.com/Monchito98/Github_RamonGuerri_2C/blob/main/Images/odisea.jpg?raw=true)
+
 Cuéntame, Musa, la historia del hombre de
 muchos senderos,
 que anduvo errante muy mucho después de
@@ -68,5 +71,12 @@ Odiseo, que anhela ver levantarse el humo de
 
 [seguir leyendo en...](http://www.ataun.eus/BIBLIOTECAGRATUITA/Cl%C3%A1sicos%20en%20Espa%C3%B1ol/Homero/Odisea.pdf)
 
+## ¿PORQUE ME GUSTA LA ODISEA?
 
+- ME GUSTA LA MITOLOGIA GRIEGA
+- ME GUSTAN LOS BARCOS
+- ME GUSTA LA TRAMA
+- TENGO GASES
+    - espero que no sea esta
 
+## Ahora hago una tabla porque me gusta la mitologia griega
