@@ -1,6 +1,8 @@
 # ***WIKI DE RAMON***
 ##### CREADO POR RAMÓN GÜERRI
+Asterisks
 
+___
 ###### fragmento de la Odisea, de Homero
 
 ![](https://github.com/Monchito98/Github_RamonGuerri_2C/blob/main/Images/odisea.jpg?raw=true)
@@ -78,5 +80,13 @@ Odiseo, que anhela ver levantarse el humo de
 - ME GUSTA LA TRAMA
 - TENGO GASES
     - espero que no sea esta
+Hyphens
 
+***
 ## Ahora hago una tabla porque me gusta la mitologia griega
+
+| Odisea        | Los siete recados de hércules           | la celestina |
+| ------------- |:-------------:| -----:|
+| ulises es inteligente      | sale todo tipo de monstruos | nunca me hela he terminado de leer |
+| el barco sale es bonito      | hércules esta fuerte     |   algún dia lo hare |
+| salen ciclopes | pero no es muy listo      |    Parmeno me cae mal |
